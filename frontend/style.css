@@ -24,10 +24,17 @@ input {
     flex: 1;
     padding: 10px;
 }
+li{
+display: flex;
+
+align-items: center;
+width: 75%
+}
 
 button {
     padding: 10px 15px;
     cursor: pointer;
+    margin-left: 10px;
 }
 
 li {

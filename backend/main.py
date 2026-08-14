@@ -44,9 +44,7 @@ def create_task(task: TaskCreate):
         "title": task.title,
         "completed": False
     }
-
     tasks.append(new_task)
-
     return new_task
 
 @app.delete("/tasks/{task_id}")
